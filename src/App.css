@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #ffffff; /* Changed to white to match image */
+  color: #333;
+}
+
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 40px;
+}
+
+/* Header & Navigation */
+header {
+  background-color: transparent;
+  padding: 40px 0;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #888;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #333;
+}
+
+/* Sections */
+section {
+  background: transparent;
+  padding: 0;
+  margin-bottom: 40px;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+/* Profile / Hero Section */
+.profile-container {
+  text-align: center;
+  margin-bottom: 60px;
+  
+  /* Animation */
+  opacity: 0; 
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-details p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* News Section */
+.news-section {
+  /* Animation with delay */
+  opacity: 0;
+  animation: fadeInUp 1s ease-out 0.3s forwards;
+}
+
+.news-section h2 {
+  font-size: 1.5rem;
+  border-bottom: none;
+  margin-bottom: 20px;
+}
+
+.news-list {
+  list-style: disc inside;
+  color: #444;
+  line-height: 1.8;
+}
+
+.news-list li {
+  margin-bottom: 10px;
+}
+
+.date {
+  font-weight: bold;
+  color: #000;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Legacy helper for cards if you still use them */
+.project-card {
+  border: 1px solid #eee;
+  padding: 20px;
+  margin-top: 10px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
